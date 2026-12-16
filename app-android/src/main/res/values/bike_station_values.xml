@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation,UnusedResources">
     <integer name="bike_station_agency_type">100</integer>
-    <string name="bike_station_data_url">https://api.gbfs.v2.2.ecovelo.mobi/tlpmobilites/gbfs.json</string>
+    <!-- REAL FEED: <string name="bike_station_data_url">https://api.gbfs.v2.2.ecovelo.mobi/tlpmobilites/gbfs.json</string> -->
+    <string name="bike_station_data_url">https://api.gbfs.v2.2.ecovelo.mobi/tlpmobilites/fr/gbfs.json</string>
     <string name="bike_station_area_min_lat">43.083858</string>
     <string name="bike_station_area_max_lat">43.241137</string>
     <string name="bike_station_area_min_lng">-0.078028</string>
